@@ -1,5 +1,7 @@
 ⌨️ Offline Typing Practice App
 
+[![Listed in ToolIndex](https://toolindex.org/badges/toolindex.svg)](https://toolindex.org/)
+
 A modern, offline-first typing practice application built with Flutter, designed to help users improve their typing speed, accuracy, and consistency through multiple practice modes and detailed performance analytics.
 
 
